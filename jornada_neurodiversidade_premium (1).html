@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jornada da Neurodiversidade — Neurodiversidade para lideranças</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{
+      --primary:#ff3e03ff; /* laranja */
+      --surface:#f7f6e2ff; /* bege   */
+      --background:#fcfffdff; /* branco esverdeado */
+      --ink:#0f172a;
+    }
+    html{scroll-behavior:smooth}
+    body{font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto; background:var(--background); color:var(--ink)}
+
+    /* HERO premium */
+    .gradient-hero{background:
+      radial-gradient(1000px 600px at 15% -10%, rgba(255,62,3,.18), transparent 55%),
+      radial-gradient(900px 500px at 100% 0%, rgba(247,246,226,.35), transparent 60%),
+      linear-gradient(180deg, #fff, var(--surface) 70%)}
+    .glass{backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); background: rgba(255,255,255,.6); border:1px solid rgba(15,23,42,.06)}
+
+    .card{background:#fff; border:1px solid rgba(15,23,42,.06); border-radius:1rem; box-shadow:0 12px 30px rgba(2,6,23,.08), 0 2px 6px rgba(2,6,23,.04); transition:transform .2s ease, box-shadow .2s ease}
+    .card:hover{transform:translateY(-2px); box-shadow:0 18px 40px rgba(2,6,23,.12), 0 3px 10px rgba(2,6,23,.06)}
+
+    .section-title{font-size:1.9rem; font-weight:900}
+    .anchor .hash{opacity:0; transform:translateX(-6px); color:#94a3b8; transition:all .2s ease}
+    .anchor:hover .hash{opacity:1; transform:translateX(0)}
+
+    /* TOC — premium hover (sem laranja) */
+    .toc a{border-left:2px solid transparent; color:#334155; transition:all .18s ease}
+    .toc a:hover{background:rgba(255,255,255,.9); color:#0f172a; border-left-color:rgba(15,23,42,.18); transform:translateX(2px)}
+    .toc a.active{border-left-color:var(--primary); color:var(--primary); font-weight:800}
+
+    /* Destaques */
+    .kpi-title{font-weight:900; line-height:1.1; font-size:clamp(1.25rem,2.4vw,1.75rem); word-break:normal; overflow-wrap:break-word; hyphens:auto}
+  </style>
+</head>
+<body>
+  <!-- HERO -->
+  <header class="gradient-hero">
+    <div class="mx-auto max-w-7xl px-6 pt-10 pb-16 lg:pt-16">
+      <div class="grid lg:grid-cols-[1.05fr_.95fr] gap-8 items-center">
+        <div>
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black leading-tight">Neurodiversidade para lideranças</h1>
+          <p class="mt-5 text-lg text-slate-700 max-w-3xl">No mundo corporativo, compreender e valorizar diferenças é um fator estratégico: amplia a inovação, melhora a resolução de problemas e fortalece equipes mais diversas e criativas. Para as lideranças, o desafio está em criar ambientes inclusivos e flexíveis, que respeitem as necessidades individuais e potencializem talentos que, muitas vezes, permanecem invisíveis em contextos tradicionais de trabalho.</p>
+        </div>
+        <div class="glass rounded-3xl p-6 md:p-8 shadow">
+          <p class="text-sm uppercase tracking-widest font-bold text-slate-500">Destaques</p>
+          <div class="mt-4 grid sm:grid-cols-3 gap-4">
+            <div class="card p-5">
+              <p class="kpi-title text-[var(--primary)]">15–20%</p>
+              <p class="text-sm text-slate-600 mt-1">da população pode ser neurodivergente</p>
+            </div>
+            <div class="card p-5">
+              <p class="kpi-title" style="color:#0f172a">+ Treinamento</p>
+              <p class="text-sm text-slate-600 mt-1">Capacitação reduz ruídos e melhora a colaboração</p>
+            </div>
+            <div class="card p-5">
+              <p class="kpi-title" style="color:#0f172a">+ Inova&shy;ção</p>
+              <p class="text-sm text-slate-600 mt-1">Diversidade cognitiva impulsiona soluções</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="mx-auto max-w-7xl px-6 lg:px-8 py-10">
+    <div class="grid lg:grid-cols-[260px_1fr] gap-10">
+      <!-- SUMÁRIO -->
+      <nav id="sumario" class="toc hidden lg:block sticky top-6 h-max">
+        <div class="card p-4">
+          <p class="text-xs uppercase tracking-wider text-slate-500 font-bold">Sumário</p>
+          <ul class="mt-3 space-y-2 text-sm">
+            <li><a class="block rounded-lg px-3 py-2" href="#o-que-e">O que é Neurodivergência?</a></li>
+            <li><a class="block rounded-lg px-3 py-2" href="#diagnosticos">Principais diagnósticos e sinais observáveis</a></li>
+            <li><a class="block rounded-lg px-3 py-2" href="#espectro">A neurodiversidade é um espectro</a></li>
+            <li><a class="block rounded-lg px-3 py-2" href="#spiky">Perfil Spiky: Habilidades em Destaque</a></li>
+            <li><a class="block rounded-lg px-3 py-2" href="#mitos">Mitos vs. Verdades</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <!-- CONTEÚDO -->
+      <main class="space-y-12">
+        <!-- O que é Neurodivergência? -->
+        <section id="o-que-e" class="anchor">
+          <h2 class="section-title flex items-baseline gap-2">O que é Neurodivergência? <span class="hash">#</span></h2>
+          <div class="prose text-slate-700">
+            <p>A neurodivergência refere-se às variações naturais no funcionamento cognitivo e neurológico entre as pessoas. Em vez de enxergar essas variações como um “desvio” do padrão, olhamos para elas como diferenças que compõem a diversidade humana. Exemplos comuns de neurodivergência incluem o Transtorno do Espectro Autista (TEA), o Transtorno do Déficit de Atenção e Hiperatividade (TDAH), o Transtorno Obsessivo-Compulsivo (TOC), a dislexia e outras condições.</p>
+            <p>No contexto organizacional, o reconhecimento da neurodiversidade é essencial para criar ambientes de trabalho mais justos, acolhedores e eficientes. Ao considerar diferentes estilos de processamento e comunicação, abrimos espaço para o potencial de cada pessoa e fortalecemos a capacidade de inovação do time.</p>
+          </div>
+        </section>
+
+        <!-- Diagnósticos e sinais -->
+        <section id="diagnosticos" class="anchor">
+          <h2 class="section-title flex items-baseline gap-2">Principais diagnósticos e sinais observáveis <span class="hash">#</span></h2>
+          <div class="grid md:grid-cols-2 gap-6 text-slate-700">
+            <div class="card p-6">
+              <h3 class="font-bold text-lg" style="color:var(--primary)">Transtorno do Espectro Autista (TEA)</h3>
+              <p class="mt-2">Pode envolver diferenças na comunicação social, preferência por rotinas e interesses específicos, ou sensibilidade a estímulos sensoriais. Pessoas com TEA podem demonstrar foco intenso, pensamento lógico e detalhista, e grande honestidade nas interações.</p>
+            </div>
+            <div class="card p-6">
+              <h3 class="font-bold text-lg" style="color:var(--primary)">Transtorno do Déficit de Atenção e Hiperatividade (TDAH / TDA)</h3>
+              <p class="mt-2">Caracteriza-se por variação na regulação da atenção, impulsividade e hiperatividade (ou, no caso de TDA, predominância de desatenção). É comum o hiperfoco em atividades de interesse e dificuldade em tarefas repetitivas ou pouco estimulantes.</p>
+            </div>
+            <div class="card p-6">
+              <h3 class="font-bold text-lg" style="color:var(--primary)">Transtorno Obsessivo-Compulsivo (TOC)</h3>
+              <p class="mt-2">Marcado por pensamentos recorrentes (obsessões) e comportamentos repetitivos (compulsões) usados para reduzir ansiedade. Pode se manifestar como busca excessiva por controle, limpeza ou simetria, mas também alto senso de responsabilidade e precisão.</p>
+            </div>
+            <div class="card p-6">
+              <h3 class="font-bold text-lg" style="color:var(--primary)">Dislexia</h3>
+              <p class="mt-2">Relaciona-se a diferenças no processamento da linguagem escrita, afetando leitura e escrita. Pessoas disléxicas costumam apresentar excelente pensamento visual e criatividade, com preferências por explicações práticas e exemplos concretos.</p>
+            </div>
+          </div>
+          <div class="mt-6 text-sm text-slate-600 italic">
+            <p><strong>Nota:</strong> A neurodiversidade é um espectro, portanto não é possível padronizar todos os sintomas. As experiências são diversas — por exemplo, uma pessoa com TEA pode não ter dificuldade de olhar nos olhos durante uma conversa. O importante é compreender que cada indivíduo apresenta sua própria combinação de forças e desafios.</p>
+          </div>
+        </section>
+
+        <!-- Espectro -->
+        <section id="espectro" class="anchor">
+          <h2 class="section-title flex items-baseline gap-2">A neurodiversidade é um espectro <span class="hash">#</span></h2>
+          <div class="grid md:grid-cols-2 gap-6">
+            <div class="card p-6 text-slate-700">
+              <p>Cada pessoa possui um conjunto único de habilidades, sensibilidades e preferências. A neurodiversidade não é uma categoria rígida, mas um espectro amplo de perfis: algumas pessoas podem apresentar maior sensibilidade a estímulos sensoriais; outras, facilidade extraordinária com padrões, lógica ou criatividade. O principal é reconhecer que não existe um modelo único de funcionamento.</p>
+              <p class="mt-3">Para lideranças, entender esse espectro significa adotar práticas de gestão que valorizem a diferença, oferecendo estrutura e clareza para que todos performem em seu melhor.</p>
+            </div>
+            <div class="card p-6 text-slate-700">
+              <p>Em vez de generalizar, o foco está na <strong>observação não julgadora</strong> e nas conversas que permitem acordos práticos de trabalho. Assim, criamos times com maior qualidade de colaboração, com segurança psicológica e respeito ao ritmo e ao modo de cada um.</p>
+              <p class="mt-3">Na prática, pensar em espectro é sair do “certo/errado” e entrar no “o que funciona melhor para este contexto, com estas pessoas?”.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Perfil Spiky -->
+        <section id="spiky" class="anchor">
+          <h2 class="section-title flex items-baseline gap-2">Perfil Spiky: Habilidades em Destaque <span class="hash">#</span></h2>
+          <div class="grid lg:grid-cols-2 gap-8 items-center">
+            <div class="card p-6">
+              <canvas id="radarSpiky" height="340"></canvas>
+            </div>
+            <div class="card p-6 text-slate-700">
+              <p>O perfil “spiky” representa um padrão de habilidades com picos e vales — áreas de altíssimo desempenho convivendo com outras em que há maior necessidade de suporte. Esse perfil é comum em pessoas neurodivergentes e, quando bem gerido, pode trazer ganhos significativos para a equipe.</p>
+              <ul class="list-disc ml-5 mt-3">
+                <li>Mapeie forças e desafios individualmente;</li>
+                <li>Distribua atividades a partir dos pontos fortes;</li>
+                <li>Ofereça recursos de clareza, previsibilidade e ergonomia sensorial.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- Mitos vs. Verdades -->
+        <section id="mitos" class="anchor">
+          <h2 class="section-title flex items-baseline gap-2">Mitos vs. Verdades <span class="hash">#</span></h2>
+          <div class="grid md:grid-cols-2 gap-6">
+            <div class="card p-6" style="background:var(--surface)"><h3 class="font-bold">Mito</h3><p class="mt-2">“Incluir colaboradores neurodivergentes gera mais custos do que benefícios.”</p></div>
+            <div class="card p-6"><h3 class="font-bold">Verdade</h3><p class="mt-2">Equipes com diversidade cognitiva tendem a decidir melhor e inovar mais. Programas estruturados mostram ganhos de qualidade e produtividade.</p></div>
+            <div class="card p-6" style="background:var(--surface)"><h3 class="font-bold">Mito</h3><p class="mt-2">“Pessoas autistas não têm empatia.”</p></div>
+            <div class="card p-6"><h3 class="font-bold">Verdade</h3><p class="mt-2">Empatia pode ser expressa de formas diferentes; ajustar a comunicação reduz ruídos e amplia colaboração.</p></div>
+            <div class="card p-6" style="background:var(--surface)"><h3 class="font-bold">Mito</h3><p class="mt-2">“Neurodivergentes são sempre geniais ou incapazes.”</p></div>
+            <div class="card p-6"><h3 class="font-bold">Verdade</h3><p class="mt-2">A neurodiversidade é ampla e heterogênea. Há talentos e desafios em diferentes graus, como em qualquer grupo humano.</p></div>
+            <div class="card p-6" style="background:var(--surface)"><h3 class="font-bold">Mito</h3><p class="mt-2">“Falar sobre o tema no trabalho é desconfortável ou perigoso.”</p></div>
+            <div class="card p-6"><h3 class="font-bold">Verdade</h3><p class="mt-2">Falar sobre o tema com respeito, informação e propósito cria um ambiente mais seguro e humano, estimulando empatia e inclusão real.</p></div>
+          </div>
+        </section>
+
+        <footer class="pt-4 pb-10 text-sm text-slate-500">
+          <p>Material complementar — Jornada da Neurodiversidade.</p>
+        </footer>
+      </main>
+    </div>
+  </div>
+
+  <!-- libs -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // TOC active state
+      const sections = document.querySelectorAll('main section.anchor');
+      const tocLinks = document.querySelectorAll('.toc a');
+      const linkById = {};
+      tocLinks.forEach(a => linkById[a.getAttribute('href').slice(1)] = a);
+      const observer = new IntersectionObserver((entries)=>{
+        entries.forEach(e=>{
+          if(e.isIntersecting){
+            const id = e.target.id;
+            tocLinks.forEach(a=>a.classList.remove('active'));
+            if(linkById[id]) linkById[id].classList.add('active');
+          }
+        })
+      }, {rootMargin:'-40% 0px -55% 0px', threshold:0});
+      sections.forEach(s=>observer.observe(s));
+
+      // Radar chart (Spiky vs Neurotípico)
+      const canvas = document.getElementById('radarSpiky');
+      if (canvas && window.Chart){
+        const ctx = canvas.getContext('2d');
+        new Chart(ctx, {
+          type: 'radar',
+          data: {
+            labels: ['Analítico','Perceptivo','Processamento','Matemática','Motor','Relacionamento','Sensorial','Verbal','Visual','Memória de trabalho'],
+            datasets: [
+              {
+                label: 'Neurodiverso (ilustrativo)',
+                data: [9,7,5,8,3,4,6,5,8,6],
+                fill: true,
+                backgroundColor: 'rgba(255,62,3,0.15)',
+                borderColor: 'rgba(255,62,3,0.7)',
+                pointBackgroundColor: 'rgba(255,62,3,1)',
+                borderWidth: 2
+              },
+              {
+                label: 'Neurotípico (ilustrativo)',
+                data: [6,6,6,6,6,6,6,6,6,6],
+                fill: true,
+                backgroundColor: 'rgba(15,23,42,0.06)',
+                borderColor: 'rgba(15,23,42,0.45)',
+                pointBackgroundColor: 'rgba(15,23,42,1)',
+                borderWidth: 2
+              }
+            ]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            scales: {
+              r: {
+                suggestedMin: 0,
+                suggestedMax: 10,
+                grid: { color: 'rgba(15,23,42,.08)' },
+                angleLines: { color: 'rgba(15,23,42,.06)' },
+                pointLabels: { color: '#0f172a', font: { size: 12 } },
+                ticks: { display: false }
+              }
+            },
+            plugins: { legend: { display: true } }
+          }
+        });
+        // garante altura do container
+        canvas.parentElement.style.minHeight = '340px';
+      }
+    });
+  </script>
+</body>
+</html>
